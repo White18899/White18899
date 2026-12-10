@@ -56,16 +56,6 @@
 
 <br/>
 
-### `// RETRO ARCADE — MONOCHROME BREAKOUT`
-
-<div align="center">
-  <a href="https://nithin.akao.in/" target="_blank">
-    <img src="./pixel-arcade.svg" width="100%" alt="Retro Monochrome Breakout Arcade — Playable on nithin.akao.in" />
-  </a>
-</div>
-
-<br/>
-
 ### `// SELECTED WORK [PORTFOLIO]`
 
 <table width="100%">
